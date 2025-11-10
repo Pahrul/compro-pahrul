@@ -7,7 +7,7 @@
     <title>Create From</title>
 </head>
 <body>
-    <h3>Matematika sederhana</h3>
+    <h3>Matematika sederhana Perkalian</h3>
    <form action="{{route ('kali-action') }}" method="post">
         @csrf <!--token variabel-->
 

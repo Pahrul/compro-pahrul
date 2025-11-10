@@ -7,8 +7,7 @@
     <title>Tambah-tambahan</title>
 </head>
 <body>
-    <h3>Matematika sederhana</h3>
-    <p>Pilih menu Aritmatika</p>
+    <h3>Matematika sederhana Tambah</h3>   
     
     <form action="{{route ('tambah-action') }}" method="post">
         @csrf <!--token variabel-->

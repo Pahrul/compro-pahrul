@@ -7,7 +7,7 @@
     <title>Create From</title>
 </head>
 <body>
-    <h3>Matematika sederhana</h3>
+    <h3>Matematika sederhana Pengurangan</h3>
    
     <form action="{{route ('kurang-action') }}" method="post">
         @csrf <!--token variabel-->
